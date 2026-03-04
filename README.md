@@ -107,22 +107,11 @@ Pre-compiled binaries are available in `/build`. You can flash them without inst
 
 ## 📸 Preview
 
-<table>
-  <tr>
-    <td align="center">
-      <img src="images/home.jpeg" width="280" /><br/>
-      <sub><b>Home Screen</b></sub>
-    </td>
-    <td align="center">
-      <img src="images/networks.jpeg" width="280" /><br/>
-      <sub><b>Network Scan</b></sub>
-    </td>
-    <td align="center">
-      <img src="images/attack.jpeg" width="280" /><br/>
-      <sub><b>Deauth Attack</b></sub>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="images/home.jpeg" alt="Home Screen" width="280" />
+  <img src="images/networks.jpeg" alt="Network Scan" width="280" />
+  <img src="images/attack.jpeg" alt="Deauth Attack" width="280" />
+</p>
 
 ---
 
