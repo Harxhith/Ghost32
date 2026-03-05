@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Ghost32 👻</h1>
+  <h1>Ghost32 💀</h1>
   <p>An ESP32-based open-source Wi-Fi network scanner and deauthentication tool.</p>
 </div>
 
